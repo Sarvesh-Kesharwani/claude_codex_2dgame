@@ -1,0 +1,1 @@
+1. also provide the character a arrow and bow weapon.
